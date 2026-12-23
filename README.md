@@ -34,3 +34,9 @@ bash checks/reproduce.sh
 ```
 
 The first command checks the stored tables. The second rebuilds them in a temporary directory and compares the outputs byte for byte. No external Python packages are needed.
+
+## Licensing / 许可
+
+Code (C++, Python and shell) is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE-MITNC-1.0.txt). Original manuscripts, notes, documentation, tables and verification output are licensed under [Creative Commons Attribution 4.0 International](LICENSE-CC-BY-4.0.txt). Third-party material retains its own terms; citation does not relicense it.
+
+代码使用 MITNC-1.0；原创文稿、说明、表格和验证输出使用 CC BY 4.0。引用的第三方材料沿用各自许可。
