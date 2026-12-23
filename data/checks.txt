@@ -1,0 +1,9 @@
+Graph parameter rows: 1280
+Positive-surplus, positive-deficit rows: 196 including k>=2: 160
+Independent polynomial checks: 177
+Cross-checked labelled graph rows: 405
+Hypergraph rows: 2441 with positive surplus and deficit: 64
+Distinct labelled families examined: 5310648
+n=9, k=2, l=3, t=3 or 4: 189 735
+Direct enumeration of all triples in the example: [(14, 189), (14, 294)]
+All checks passed.
